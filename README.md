@@ -3,6 +3,8 @@
 Full stack developer who ships products end to end: idea → design → code → paying users.
 I build with **Next.js, TypeScript, Node.js, Supabase and Cloudflare**, and use AI coding agents (Claude Code, Codex) every day.
 
+I like taking complicated things and turning them into simple, working versions anyone can use. When a product doesn't do what I need, I build my own and ship it: a job board that alerts me the moment a role opens, a to-do app that keeps me consistent, a webcam that doesn't lie about its specs, and a home where small gaming creators can reach a bigger audience.
+
 ## What I've shipped
 
 **[Opening.live](https://opening.live)**: startup job-alert SaaS (co-founder)
