@@ -21,7 +21,12 @@ I build with **Next.js, TypeScript, Node.js, Supabase and Cloudflare**, and use 
 - Sends daily notifications and reminders to keep showing up, inspired by *Atomic Habits*
 - Installable PWA, synced live across all devices. Supabase + Vercel
 
-**[Webcam](https://webcam-five-rust.vercel.app)**: use your phone as your computer's webcam. Free, no watermark, no app install.
+**[Webcam](https://webcam-five-rust.vercel.app)**: turn any phone into a reliable streaming webcam, free
+- Built after webcam brands let me down with false advertising, and my old phone didn't fit my home streaming setup
+- Consistent quality and FPS, works in OBS in a few clicks, no app install, no watermark, and your video stays private
+- Fail-safes: drops reconnect on their own within minutes, no manual reconnect needed
+- Only ~2 KB of internet to connect; the video then flows over your own Wi-Fi router at no cost
+- Next: phone-to-phone preview, so you can watch a recording on a second phone while the first one records. Challenge: mobile OSes don't let multiple apps use the camera at once
 
 ## Stack
 
