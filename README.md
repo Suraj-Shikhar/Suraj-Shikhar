@@ -8,7 +8,7 @@ I like taking complicated things and turning them into simple, working versions 
 ## What I've shipped
 
 **[Opening.live](https://opening.live)**: startup job-alert SaaS (co-founder)
-- Checks Greenhouse/Ashby career pages of 20 top startups every 10 minutes, tracking 2,800+ live roles
+- Checks pages of 20 top startups every 10 minutes, tracking 2,800+ live roles
 - 20+ users and 2 paying subscribers within 3 days of launch (Free / $9 / $19 plans)
 - Next.js, TypeScript, Supabase (Postgres), Cloudflare Workers, Google OAuth, programmatic SEO
 
