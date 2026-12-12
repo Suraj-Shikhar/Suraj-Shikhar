@@ -15,7 +15,11 @@ I build with **Next.js, TypeScript, Node.js, Supabase and Cloudflare**, and use 
 - Vision: a place where small creators reach a vast audience
 - Paired with my gaming channel **originrazorlive** (YouTube + Instagram): content builds the community, and the community feeds the product
 
-**[Daybook](https://daybook-sage-tau.vercel.app)**: installable PWA for tasks, ideas, saved reels and learning goals with hours tracking, synced live across all devices. Supabase + Vercel.
+**[Daybook](https://daybook-sage-tau.vercel.app)**: the to-do app I couldn't find, so I built it
+- No to-do app fit how I actually work, so I made my own, aiming to be the best to-do app out there
+- One home for tasks, new ideas, saved reels to remake or revisit, and learning goals with hours tracking
+- Sends daily notifications and reminders to keep showing up, inspired by *Atomic Habits*
+- Installable PWA, synced live across all devices. Supabase + Vercel
 
 **[Webcam](https://webcam-five-rust.vercel.app)**: use your phone as your computer's webcam. Free, no watermark, no app install.
 
