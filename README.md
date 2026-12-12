@@ -17,7 +17,8 @@ I like taking complicated things and turning them into simple, working versions 
 - Vision: a place where small creators reach a vast audience
 - Paired with my gaming channel **originrazorlive** (YouTube + Instagram): content builds the community, and the community feeds the product
 
-**[Daybook](https://daybook-sage-tau.vercel.app)**: the to-do app I couldn't find, so I built it
+**[Daybook](https://www.statsip.com)**: the to-do app I couldn't find, so I built it
+- Live at [statsip.com](https://www.statsip.com) (also on [Vercel](https://daybook-sage-tau.vercel.app))
 - No to-do app fit how I actually work, so I made my own, aiming to be the best to-do app out there
 - One home for tasks, new ideas, saved reels to remake or revisit, and learning goals with hours tracking
 - Sends daily notifications and reminders to keep showing up, inspired by *Atomic Habits*
