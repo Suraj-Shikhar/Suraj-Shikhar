@@ -26,6 +26,7 @@ I like taking complicated things and turning them into simple, working versions 
 - Installable PWA, synced live across all devices. Supabase + Vercel
 
 **[Webcam](https://webcam-five-rust.vercel.app)**: turn any phone into a reliable streaming webcam, free
+- ▶ [See it in action (Instagram reel)](https://www.instagram.com/reel/Dg2e_igS_UJ/)
 - Built after webcam brands let me down with false advertising, and my old phone didn't fit my home streaming setup
 - Consistent quality and FPS, works in OBS in a few clicks, no app install, no watermark, and your video stays private
 - Fail-safes: drops reconnect on their own within minutes, no manual reconnect needed
